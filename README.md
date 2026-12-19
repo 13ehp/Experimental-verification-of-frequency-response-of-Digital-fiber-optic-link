@@ -71,18 +71,11 @@ Fiber optic links can be used for transmission of both digital and analog signal
 ---
 
 ## TABULATION
+<img width="1080" height="1094" alt="WhatsApp Image 2026-12-09 at 10 42 51 PM" src="https://github.com/user-attachments/assets/c1d5c950-3795-4ac5-bc1a-01f0076f495f" />
 
-| Frequency (Hz) | Output Signal Amplitude (Vo) | Gain = Vo/Vi | Gain (dB) |
-|----------------|-------------------------------|--------------|-----------|
-|                |                               |              |           |
-|                |                               |              |           |
-
----
 
 ## MODEL GRAPH
-*(Attach plotted graph of Gain vs Frequency here)*
-
----
+<img width="1280" height="916" alt="WhatsApp Image 2026-12-09 at 10 44 49 PM" src="https://github.com/user-attachments/assets/b47bf4d5-8ab3-4142-be47-bb4e8235f47f" />
 
 ## RESULT
 The digital signal was successfully transmitted through **660nm and 950nm fiber optic links** and reproduced at the receiver end.  
